@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BUKTIRAPI — Aplikasi Serah Terima Barang & Inventaris Profesional</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              900: '#0F172A',
+              800: '#1E293B',
+              700: '#334155',
+            },
+            brand: {
+              blue: '#3B82F6',
+              hover: '#2563EB',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+    .animate-float { animation: float 4s ease-in-out infinite; }
+    
+    @keyframes pulseGlow {
+      0%, 100% { box-shadow: 0 0 15px rgba(59, 130, 246, 0.4); }
+      50% { box-shadow: 0 0 30px rgba(59, 130, 246, 0.8); }
+    }
+    .animate-pulse-glow { animation: pulseGlow 3s infinite; }
+  </style>
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans antialiased selection:bg-brand-blue selection:text-white">
+
+  <!-- TOP ANNOUNCEMENT BAR -->
+  <div class="bg-gradient-to-r from-blue-600 to-indigo-600 text-white text-xs font-semibold py-2.5 px-4 text-center tracking-wide">
+    ⚡ <span class="underline decoration-wavy">PROMO SPESIAL WINME</span>: Diskon Spesial Akses Lifetime Hanya Rp30.000 (Coret Rp99.000).
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-50 bg-slate-900/80 backdrop-blur-md border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <div class="flex items-center space-x-3">
+        <div class="w-10 h-10 rounded-xl bg-brand-blue flex items-center justify-center font-extrabold text-white text-xl shadow-lg shadow-blue-500/30">
+          B
+        </div>
+        <div>
+          <span class="font-extrabold text-lg tracking-wider text-white">BUKTIRAPI</span>
+          <p class="text-[10px] text-slate-400">Properly Documented</p>
+        </div>
+      </div>
+      <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-300">
+        <a href="#fitur" class="hover:text-brand-blue transition-colors">Fitur Unggulan</a>
+        <a href="#cara-kerja" class="hover:text-brand-blue transition-colors">Cara Kerja</a>
+        <a href="#harga" class="hover:text-brand-blue transition-colors">Harga Spesial</a>
+      </div>
+      <div>
+        <a href="https://winme.id/jayaraya1/buktirapi-semua-bukti-tersimpan-rapi" class="bg-brand-blue hover:bg-brand-hover text-white text-xs font-bold px-5 py-3 rounded-xl shadow-lg shadow-blue-500/25 transition-all transform hover:-translate-y-0.5">
+          Beli di Winme
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="relative pt-20 pb-28 overflow-hidden bg-gradient-to-b from-slate-900 via-slate-800 to-slate-900">
+    <div class="absolute inset-0 opacity-20 bg-[radial-gradient(#3B82F6_1px,transparent_1px)] [background-size:24px_24px]"></div>
+    
+    <div class="max-w-7xl mx-auto px-6 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+        <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-blue-500/10 border border-blue-500/30 text-blue-400 text-xs font-bold uppercase tracking-wider">
+          <span class="w-2 h-2 rounded-full bg-blue-400 animate-pulse"></span>
+          <span>Aplikasi Pencatatan Serah Terima Aset & Inventaris</span>
+        </div>
+        
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-tight">
+          Semua Bukti, <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-400">Tersimpan Rapi & Sah!</span>
+        </h1>
+        
+        <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+          Solusi digital terbaik untuk instansi, sekolah, kantor, maupun bisnis sewa barang. Kelola inventaris, rekam jam peminjaman, foto kondisi fisik, tanda tangan digital langsung di layar, dan cetak PDF Berita Acara ber-QR Code dalam hitungan detik.
+        </p>
+
+        <div class="pt-4 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+          <a href="https://winme.id/jayaraya1/buktirapi-semua-bukti-tersimpan-rapi" class="w-full sm:w-auto bg-gradient-to-r from-blue-600 to-brand-blue hover:from-blue-700 hover:to-blue-600 text-white font-extrabold text-sm px-8 py-4 rounded-2xl shadow-xl shadow-blue-600/30 text-center transition-all transform hover:-translate-y-1 animate-pulse-glow">
+            🚀 Amankan Akses — Rp30.000 <span class="line-through opacity-70 text-xs ml-1">Rp99.000</span>
+          </a>
+          <a href="#fitur" class="w-full sm:w-auto bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold text-sm px-6 py-4 rounded-2xl border border-slate-700 text-center transition-all">
+            Pelajari Fiturnya ↓
+          </a>
+        </div>
+
+        <div class="flex items-center justify-center lg:justify-start space-x-6 pt-4 text-xs text-slate-400">
+          <div class="flex items-center space-x-2">
+            <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
+            <span>Tanpa Biaya Bulanan</span>
+          </div>
+          <div class="flex items-center space-x-2">
+            <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
+            <span>Input Manual & Pilih Inventaris</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- MOCKUP PREVIEW CARD -->
+      <div class="lg:col-span-5 flex justify-center">
+        <div class="relative w-full max-w-md animate-float">
+          <div class="absolute -inset-1.5 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-3xl blur-xl opacity-50"></div>
+          <div class="relative bg-slate-900 border border-slate-700 rounded-2xl p-6 shadow-2xl space-y-4">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-4">
+              <div class="flex items-center space-x-2">
+                <span class="w-3 h-3 rounded-full bg-red-500"></span>
+                <span class="w-3 h-3 rounded-full bg-amber-500"></span>
+                <span class="w-3 h-3 rounded-full bg-emerald-500"></span>
+              </div>
+              <span class="text-[11px] font-mono text-slate-400">BUKTIRAPI v1.0 — Winme Edition</span>
+            </div>
+
+            <div class="bg-slate-800/60 rounded-xl p-4 border border-slate-700/60 space-y-3">
+              <div class="flex justify-between items-center text-xs">
+                <span class="text-slate-400">No. Berita Acara</span>
+                <span class="font-mono font-bold text-blue-400">TRX-2026-0002</span>
+              </div>
+              <div class="flex justify-between items-center text-xs">
+                <span class="text-slate-400">Penerima / Peminjam</span>
+                <span class="font-semibold text-white">Siti Rahmawati (Lab Komputer)</span>
+              </div>
+              <div class="flex justify-between items-center text-xs">
+                <span class="text-slate-400">Waktu Penyerahan</span>
+                <span class="text-slate-300">06 Des 2026 (09:15 WITA)</span>
+              </div>
+              <div class="pt-2 border-t border-slate-700 flex justify-between items-center">
+                <span class="text-xs px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-400 font-semibold text-[10px]">● Status: Dipinjam</span>
+                <span class="text-xs text-blue-400 font-bold">PDF A4 Ready →</span>
+              </div>
+            </div>
+
+            <div class="p-3 bg-blue-500/10 border border-blue-500/20 rounded-xl flex items-center space-x-3">
+              <div class="w-8 h-8 rounded-lg bg-blue-500 flex items-center justify-center text-white font-bold text-xs">✓</div>
+              <div>
+                <p class="text-xs font-bold text-white">Tanda Tangan & QR Code Verifikasi</p>
+                <p class="text-[10px] text-slate-400">Dokumen sah bebas sengketa kehilangan aset.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FITUR UTAMA -->
+  <section id="fitur" class="py-24 bg-slate-900 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Fitur Unggulan BUKTIRAPI</h2>
+        <p class="text-slate-400 text-sm sm:text-base">
+          Dirancang dengan teknologi web modern yang ringan, cepat, dan sangat mudah dioperasikan di laptop maupun HP Android.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Card 1 -->
+        <div class="bg-slate-800/50 border border-slate-700/70 p-8 rounded-2xl hover:border-brand-blue/50 transition-all group">
+          <div class="w-12 h-12 rounded-xl bg-blue-500/10 text-brand-blue flex items-center justify-center mb-6 group-hover:bg-brand-blue group-hover:text-white transition-colors">
+            <i data-lucide="package-plus" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-2">Input Manual & Auto-Save Inventaris</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Pilih dari daftar inventaris master atau ketik nama/kode barang secara manual di form serah terima. Sistem otomatis menyimpannya ke database inventaris Anda.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-slate-800/50 border border-slate-700/70 p-8 rounded-2xl hover:border-brand-blue/50 transition-all group">
+          <div class="w-12 h-12 rounded-xl bg-blue-500/10 text-brand-blue flex items-center justify-center mb-6 group-hover:bg-brand-blue group-hover:text-white transition-colors">
+            <i data-lucide="clock" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-2">Presisi Tanggal & Jam</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Dilengkapi input jam masuk dan jam pengembalian. Sangat ideal untuk peminjaman jangka pendek berdurasi beberapa jam di hari yang sama.
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-slate-800/50 border border-slate-700/70 p-8 rounded-2xl hover:border-brand-blue/50 transition-all group">
+          <div class="w-12 h-12 rounded-xl bg-blue-500/10 text-brand-blue flex items-center justify-center mb-6 group-hover:bg-brand-blue group-hover:text-white transition-colors">
+            <i data-lucide="pen-tool" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-2">Tanda Tangan Digital Canvas</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Area tanda tangan responsif untuk pihak pertama (pemberi) dan pihak kedua (penerima) langsung di layar sentuh atau mouse dengan tombol ulangi.
+          </p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="bg-slate-800/50 border border-slate-700/70 p-8 rounded-2xl hover:border-brand-blue/50 transition-all group">
+          <div class="w-12 h-12 rounded-xl bg-blue-500/10 text-brand-blue flex items-center justify-center mb-6 group-hover:bg-brand-blue group-hover:text-white transition-colors">
+            <i data-lucide="camera" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-2">Dokumentasi Foto Fisik</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Ambil foto kondisi barang secara langsung menggunakan kamera HP atau unggah dari galeri untuk memastikan transparansi kondisi fisik aset.
+          </p>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="bg-slate-800/50 border border-slate-700/70 p-8 rounded-2xl hover:border-brand-blue/50 transition-all group">
+          <div class="w-12 h-12 rounded-xl bg-blue-500/10 text-brand-blue flex items-center justify-center mb-6 group-hover:bg-brand-blue group-hover:text-white transition-colors">
+            <i data-lucide="file-check" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-2">PDF A4 & QR Code Verifikasi</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Cetak dokumen Berita Acara berstandar ukuran A4 secara instan menggunakan generator vektor murni anti-blank, lengkap dengan QR Code verifikasi unik.
+          </p>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="bg-slate-800/50 border border-slate-700/70 p-8 rounded-2xl hover:border-brand-blue/50 transition-all group">
+          <div class="w-12 h-12 rounded-xl bg-blue-500/10 text-brand-blue flex items-center justify-center mb-6 group-hover:bg-brand-blue group-hover:text-white transition-colors">
+            <i data-lucide="smartphone" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-2">Responsif & PWA Ready</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Dapat dipasang dan diakses dengan lancar di berbagai perangkat (laptop, tablet, dan smartphone) untuk kemudahan operasional harian.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING SECTION -->
+  <section id="harga" class="py-24 bg-gradient-to-b from-slate-900 to-slate-800 border-t border-slate-800">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="bg-slate-900 border-2 border-brand-blue rounded-3xl p-8 sm:p-12 shadow-2xl relative overflow-hidden text-center max-w-2xl mx-auto">
+        <div class="absolute -top-12 -right-12 w-40 h-40 bg-blue-500/20 rounded-full blur-2xl"></div>
+        
+        <span class="px-4 py-1.5 rounded-full bg-blue-500/20 text-blue-400 text-xs font-bold uppercase tracking-wider border border-blue-500/30">
+          Akses Seumur Hidup (Lifetime License)
+        </span>
+
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-6">Paket Profesional BUKTIRAPI</h2>
+        <p class="text-slate-400 text-sm mt-2">Dapatkan akses penuh aplikasi siap pakai tanpa batasan transaksi.</p>
+
+        <div class="my-8 flex items-center justify-center space-x-3">
+          <span class="text-5xl sm:text-6xl font-black text-white">Rp30.000</span>
+          <div class="text-left">
+            <span class="text-slate-500 line-through text-sm font-semibold">Rp99.000</span>
+            <span class="block text-xs font-bold text-emerald-400">Hemat 70%</span>
+          </div>
+        </div>
+
+        <ul class="text-left text-sm text-slate-300 space-y-3 mb-8 max-w-md mx-auto">
+          <li class="flex items-center space-x-3">
+            <i data-lucide="check" class="w-5 h-5 text-emerald-400 flex-shrink-0"></i>
+            <span>Akses Aplikasi Penuh (Single-File App Siap Deploy)</span>
+          </li>
+          <li class="flex items-center space-x-3">
+            <i data-lucide="check" class="w-5 h-5 text-emerald-400 flex-shrink-0"></i>
+            <span>Manajemen Inventaris & Input Manual Tanpa Batas</span>
+          </li>
+          <li class="flex items-center space-x-3">
+            <i data-lucide="check" class="w-5 h-5 text-emerald-400 flex-shrink-0"></i>
+            <span>Tanda Tangan Digital & Unduh PDF Ber-QR Code</span>
+          </li>
+          <li class="flex items-center space-x-3">
+            <i data-lucide="check" class="w-5 h-5 text-emerald-400 flex-shrink-0"></i>
+            <span>Bisa Dipasang di GitHub Pages / Server Sendiri</span>
+          </li>
+        </ul>
+
+        <a href="https://winme.id/jayaraya1/buktirapi-semua-bukti-tersimpan-rapi" class="block w-full bg-brand-blue hover:bg-brand-hover text-white font-extrabold text-base py-4 rounded-2xl shadow-xl shadow-blue-500/30 transition-all transform hover:-translate-y-0.5">
+          🔥 AMANKAN PROMO DI WINME — BELI SEKARANG
+        </a>
+        <p class="text-[11px] text-slate-500 mt-4">Transaksi aman dan terverifikasi melalui platform resmi Winme.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section class="py-20 bg-slate-900 border-t border-slate-800">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-2xl sm:text-3xl font-bold text-center text-white mb-12">Pertanyaan yang Sering Diajukan (FAQ)</h2>
+      
+      <div class="space-y-6">
+        <div class="bg-slate-800/40 border border-slate-700 rounded-xl p-6">
+          <h3 class="font-bold text-white text-base mb-2">Bagaimana cara mendapatkan aplikasinya setelah checkout di Winme?</h3>
+          <p class="text-slate-400 text-sm">Setelah pembayaran Anda di Winme dikonfirmasi, Anda akan langsung diarahkan untuk mengunduh file aplikasi BUKTIRAPI yang siap digunakan.</p>
+        </div>
+
+        <div class="bg-slate-800/40 border border-slate-700 rounded-xl p-6">
+          <h3 class="font-bold text-white text-base mb-2">Apakah ada biaya berlangganan bulanan?</h3>
+          <p class="text-slate-400 text-sm">Tidak ada. Cukup bayar sekali seharga Rp30.000, Anda berhak menggunakan aplikasi ini selamanya tanpa biaya tambahan.</p>
+        </div>
+
+        <div class="bg-slate-800/40 border border-slate-700 rounded-xl p-6">
+          <h3 class="font-bold text-white text-base mb-2">Di mana data transaksi dan inventaris saya disimpan?</h3>
+          <p class="text-slate-400 text-sm">Data disimpan secara aman di dalam penyimpanan lokal browser perangkat Anda (LocalStorage), sehingga privasi instansi Anda terjaga sepenuhnya.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-950 py-12 border-t border-slate-800 text-center text-xs text-slate-500">
+    <div class="max-w-7xl mx-auto px-6 space-y-4">
+      <div class="flex items-center justify-center space-x-2">
+        <div class="w-6 h-6 rounded-lg bg-brand-blue flex items-center justify-center text-white font-bold text-xs">B</div>
+        <span class="font-bold text-slate-300">BUKTIRAPI</span>
+      </div>
+      <p>Every Handover, Properly Documented. Hak Cipta Dilindungi.</p>
+    </div>
+  </footer>
+
+  <!-- Initialize Lucide Icons -->
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
